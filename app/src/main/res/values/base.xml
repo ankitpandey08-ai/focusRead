@@ -1,0 +1,16 @@
+<resources>
+    <string name="title">FocusRead</string>
+    <string name="summary">Enlarge words from a selected area as you read.</string>
+    <string name="description">FocusRead helps you read small or changing text with a center lens. After you start the lens and select an area, it reads visible text from the active app. Optional image mode on Android 14 and later captures the active window to recognize English text in your selection. Processing stays on this device. The app has no internet permission. Close the lens with the X to stop.</string>
+    <color name="paper">#F5F8F9</color>
+    <color name="ink">#102632</color>
+    <style name="Theme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="android:colorAccent">#007965</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:statusBarColor">@color/paper</item>
+        <item name="android:navigationBarColor">@color/paper</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

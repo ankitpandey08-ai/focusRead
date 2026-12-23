@@ -1,0 +1,8 @@
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/description" android:summary="@string/summary"
+    android:accessibilityEventTypes="typeWindowContentChanged|typeWindowStateChanged|typeViewScrolled|typeWindowsChanged|typeViewTextChanged"
+    android:accessibilityFeedbackType="feedbackVisual"
+    android:accessibilityFlags="flagRetrieveInteractiveWindows"
+    android:canRetrieveWindowContent="true" android:canTakeScreenshot="true"
+    android:isAccessibilityTool="true" android:notificationTimeout="90"
+    android:settingsActivity="dev.focusread.app.Home" />
